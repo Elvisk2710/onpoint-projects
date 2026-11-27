@@ -29,6 +29,9 @@ $out .= "\n## Main pages\n";
 foreach ($p['static_pages'] as $path) {
     $out .= '- ' . SITE_URL . $path . "\n";
 }
+foreach (public_pages() as $pg) {
+    $out .= '- ' . SITE_URL . '/' . $pg['slug'] . ' (' . $pg['title'] . ")\n";
+}
 $out .= "\n## {$p['blog_name']}\n{$p['blog_description']}\n\n";
 if (!$posts) {
     $out .= "(No articles published yet.)\n";

@@ -12,6 +12,10 @@ function admin_nav_items(): array
     if (FEATURE_PROJECTS) {
         $items['projects'] = ['projects.php', 'Projects', 'M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6'];
     }
+    if (content_kinds()) {
+        $items['content'] = ['content.php', 'Website content', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'];
+    }
+    $items['pages'] = ['pages.php', 'Pages', 'M7 3h8l4 4v14H7zM14 3v5h5M10 13h6M10 17h6'];
     $items['messages'] = ['messages.php', 'Messages', 'M4 6h16v12H4zM4 7l8 6 8-6'];
     $items['settings'] = ['settings.php', 'Settings', 'M12 15a3 3 0 100-6 3 3 0 000 6zM19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z'];
     return $items;

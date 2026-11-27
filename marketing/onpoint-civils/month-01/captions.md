@@ -14,7 +14,7 @@ Your next chapter starts here.
 • Water and sewer infrastructure.
 • Building and structural works.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -24,7 +24,7 @@ Your next chapter starts here.
 
 Road construction and drainage. Water and sewer infrastructure. Building and structural works.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -36,7 +36,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Your next chapter starts here. Road construction and drainage. Water and sewer infrastructure. Building and structural works. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Your next chapter starts here. Road construction and drainage. Water and sewer infrastructure. Building and structural works. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -54,7 +54,7 @@ Good roads begin with good ground.
 • Base layers distribute traffic loads.
 • Surfacing protects the layers beneath.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -64,7 +64,7 @@ Good roads begin with good ground.
 
 Subgrade supports the pavement. Base layers distribute traffic loads. Surfacing protects the layers beneath.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -76,7 +76,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Good roads begin with good ground. Subgrade supports the pavement. Base layers distribute traffic loads. Surfacing protects the layers beneath. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Good roads begin with good ground. Subgrade supports the pavement. Base layers distribute traffic loads. Surfacing protects the layers beneath. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -94,7 +94,7 @@ The right tools. The right conversation.
 • Plan access and working space.
 • Coordinate operators and site activities.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -104,7 +104,7 @@ The right tools. The right conversation.
 
 Define the work before selecting machinery. Plan access and working space. Coordinate operators and site activities.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -116,7 +116,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-The right tools. The right conversation. Define the work before selecting machinery. Plan access and working space. Coordinate operators and site activities. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+The right tools. The right conversation. Define the work before selecting machinery. Plan access and working space. Coordinate operators and site activities. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -134,7 +134,7 @@ Bring your plans. Let’s talk.
 • Include drawings and available surveys.
 • Set out scope and target dates.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -144,7 +144,7 @@ Bring your plans. Let’s talk.
 
 Describe the location and intended use. Include drawings and available surveys. Set out scope and target dates.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -156,7 +156,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Bring your plans. Let’s talk. Describe the location and intended use. Include drawings and available surveys. Set out scope and target dates. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Bring your plans. Let’s talk. Describe the location and intended use. Include drawings and available surveys. Set out scope and target dates. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -174,7 +174,7 @@ See how far a good plan can go.
 • A detail shows the activity.
 • A repeat angle makes progress visible.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -184,7 +184,7 @@ See how far a good plan can go.
 
 A wide view establishes the work area. A detail shows the activity. A repeat angle makes progress visible.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -196,7 +196,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-See how far a good plan can go. A wide view establishes the work area. A detail shows the activity. A repeat angle makes progress visible. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+See how far a good plan can go. A wide view establishes the work area. A detail shows the activity. A repeat angle makes progress visible. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -214,7 +214,7 @@ A good visit starts with safety.
 • Report to the site representative.
 • Stay inside designated visitor areas.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -224,7 +224,7 @@ A good visit starts with safety.
 
 Wear the required protective equipment. Report to the site representative. Stay inside designated visitor areas.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -236,7 +236,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-A good visit starts with safety. Wear the required protective equipment. Report to the site representative. Stay inside designated visitor areas. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+A good visit starts with safety. Wear the required protective equipment. Report to the site representative. Stay inside designated visitor areas. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -254,7 +254,7 @@ Your project deserves a proper start.
 • Tell us which services you need.
 • Send enquiries through our website.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -264,7 +264,7 @@ Your project deserves a proper start.
 
 Describe the project and its location. Tell us which services you need. Send enquiries through our website.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -276,7 +276,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Your project deserves a proper start. Describe the project and its location. Tell us which services you need. Send enquiries through our website. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Your project deserves a proper start. Describe the project and its location. Tell us which services you need. Send enquiries through our website. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -294,7 +294,7 @@ Every step has a next step.
 • Explain what the next activity depends on.
 • Flag decisions that need attention.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -304,7 +304,7 @@ Every step has a next step.
 
 Record what changed since the last update. Explain what the next activity depends on. Flag decisions that need attention.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -316,7 +316,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Every step has a next step. Record what changed since the last update. Explain what the next activity depends on. Flag decisions that need attention. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Every step has a next step. Record what changed since the last update. Explain what the next activity depends on. Flag decisions that need attention. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -334,7 +334,7 @@ Water connects a community.
 • Valves support isolation and maintenance.
 • Testing happens before commissioning.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -344,7 +344,7 @@ Water connects a community.
 
 Supply feeds a distribution network. Valves support isolation and maintenance. Testing happens before commissioning.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -356,7 +356,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Water connects a community. Supply feeds a distribution network. Valves support isolation and maintenance. Testing happens before commissioning. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Water connects a community. Supply feeds a distribution network. Valves support isolation and maintenance. Testing happens before commissioning. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -374,7 +374,7 @@ Good work takes good people.
 • Site teams organise construction activities.
 • Quality teams check work against specifications.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -384,7 +384,7 @@ Good work takes good people.
 
 Designers define the technical requirements. Site teams organise construction activities. Quality teams check work against specifications.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -396,7 +396,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Good work takes good people. Designers define the technical requirements. Site teams organise construction activities. Quality teams check work against specifications. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Good work takes good people. Designers define the technical requirements. Site teams organise construction activities. Quality teams check work against specifications. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -414,7 +414,7 @@ Plan the connections early.
 • Coordinate crossings with other services.
 • Plan testing and handover requirements.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -424,7 +424,7 @@ Plan the connections early.
 
 Check routes and levels early. Coordinate crossings with other services. Plan testing and handover requirements.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -436,7 +436,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Plan the connections early. Check routes and levels early. Coordinate crossings with other services. Plan testing and handover requirements. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Plan the connections early. Check routes and levels early. Coordinate crossings with other services. Plan testing and handover requirements. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -454,7 +454,7 @@ Before the pour, make a plan.
 • Plan access and concrete delivery.
 • Agree placement, testing and curing procedures.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -464,7 +464,7 @@ Before the pour, make a plan.
 
 Confirm approved drawings and checks. Plan access and concrete delivery. Agree placement, testing and curing procedures.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -476,7 +476,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Before the pour, make a plan. Confirm approved drawings and checks. Plan access and concrete delivery. Agree placement, testing and curing procedures. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Before the pour, make a plan. Confirm approved drawings and checks. Plan access and concrete delivery. Agree placement, testing and curing procedures. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -494,7 +494,7 @@ Start the day with everyone in mind.
 • Identify the hazards workers will face.
 • Agree controls and emergency arrangements.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -504,7 +504,7 @@ Start the day with everyone in mind.
 
 Discuss the tasks planned for that day. Identify the hazards workers will face. Agree controls and emergency arrangements.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -516,7 +516,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Start the day with everyone in mind. Discuss the tasks planned for that day. Identify the hazards workers will face. Agree controls and emergency arrangements. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Start the day with everyone in mind. Discuss the tasks planned for that day. Identify the hazards workers will face. Agree controls and emergency arrangements. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -534,7 +534,7 @@ A clearer brief. A better conversation.
 • Specifications define required performance.
 • A clear scope helps make quotes comparable.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -544,7 +544,7 @@ A clearer brief. A better conversation.
 
 Surveys describe existing conditions. Specifications define required performance. A clear scope helps make quotes comparable.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -556,7 +556,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-A clearer brief. A better conversation. Surveys describe existing conditions. Specifications define required performance. A clear scope helps make quotes comparable. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+A clearer brief. A better conversation. Surveys describe existing conditions. Specifications define required performance. A clear scope helps make quotes comparable. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -574,7 +574,7 @@ Progress worth keeping track of.
 • Record inspections and outstanding work.
 • Explain the next stage of construction.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -584,7 +584,7 @@ Progress worth keeping track of.
 
 State exactly what has been completed. Record inspections and outstanding work. Explain the next stage of construction.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -596,7 +596,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Progress worth keeping track of. State exactly what has been completed. Record inspections and outstanding work. Explain the next stage of construction. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Progress worth keeping track of. State exactly what has been completed. Record inspections and outstanding work. Explain the next stage of construction. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -614,7 +614,7 @@ Built with checks along the way.
 • Concrete testing follows the project specification.
 • Keep inspection and test records together.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -624,7 +624,7 @@ Built with checks along the way.
 
 Earthworks require specified compaction checks. Concrete testing follows the project specification. Keep inspection and test records together.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -636,7 +636,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Built with checks along the way. Earthworks require specified compaction checks. Concrete testing follows the project specification. Keep inspection and test records together. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Built with checks along the way. Earthworks require specified compaction checks. Concrete testing follows the project specification. Keep inspection and test records together. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -654,7 +654,7 @@ The people matter most.
 • Use protective equipment suited to the task.
 • Report changing conditions to the supervisor.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -664,7 +664,7 @@ The people matter most.
 
 Plan work to control hazards first. Use protective equipment suited to the task. Report changing conditions to the supervisor.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -676,7 +676,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-The people matter most. Plan work to control hazards first. Use protective equipment suited to the task. Report changing conditions to the supervisor. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+The people matter most. Plan work to control hazards first. Use protective equipment suited to the task. Report changing conditions to the supervisor. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -694,7 +694,7 @@ From an idea to a place.
 • Inspect work before it is covered.
 • Track defects and close-out documents.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -704,7 +704,7 @@ From an idea to a place.
 
 Check setting out before construction. Inspect work before it is covered. Track defects and close-out documents.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -716,7 +716,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-From an idea to a place. Check setting out before construction. Inspect work before it is covered. Track defects and close-out documents. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+From an idea to a place. Check setting out before construction. Inspect work before it is covered. Track defects and close-out documents. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -734,7 +734,7 @@ Every machine has its part.
 • A grader shapes levels and profiles.
 • A roller compacts suitable material.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -744,7 +744,7 @@ Every machine has its part.
 
 An excavator digs and moves material. A grader shapes levels and profiles. A roller compacts suitable material.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -756,7 +756,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Every machine has its part. An excavator digs and moves material. A grader shapes levels and profiles. A roller compacts suitable material. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Every machine has its part. An excavator digs and moves material. A grader shapes levels and profiles. A roller compacts suitable material. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -774,7 +774,7 @@ There’s a question behind every project.
 • Water and sewer infrastructure.
 • Drainage and building foundations.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -784,7 +784,7 @@ There’s a question behind every project.
 
 Road construction layers. Water and sewer infrastructure. Drainage and building foundations.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -796,7 +796,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-There’s a question behind every project. Road construction layers. Water and sewer infrastructure. Drainage and building foundations. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+There’s a question behind every project. Road construction layers. Water and sewer infrastructure. Drainage and building foundations. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -814,7 +814,7 @@ Choose with confidence.
 • Discuss capacity and quality procedures.
 • Clarify scope, programme and communication.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -824,7 +824,7 @@ Choose with confidence.
 
 Ask about relevant project experience. Discuss capacity and quality procedures. Clarify scope, programme and communication.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -836,7 +836,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Choose with confidence. Ask about relevant project experience. Discuss capacity and quality procedures. Clarify scope, programme and communication. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Choose with confidence. Ask about relevant project experience. Discuss capacity and quality procedures. Clarify scope, programme and communication. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -854,7 +854,7 @@ Make room for the weather.
 • Allow for weather-sensitive activities.
 • Keep drainage routes under review.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -864,7 +864,7 @@ Make room for the weather.
 
 Protect exposed work from runoff. Allow for weather-sensitive activities. Keep drainage routes under review.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -876,7 +876,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Make room for the weather. Protect exposed work from runoff. Allow for weather-sensitive activities. Keep drainage routes under review. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Make room for the weather. Protect exposed work from runoff. Allow for weather-sensitive activities. Keep drainage routes under review. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -894,7 +894,7 @@ Give the rain somewhere to go.
 • Blocked outlets can cause ponding.
 • Maintenance matters after construction.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -904,7 +904,7 @@ Give the rain somewhere to go.
 
 Drainage moves runoff away from the pavement. Blocked outlets can cause ponding. Maintenance matters after construction.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -916,7 +916,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Give the rain somewhere to go. Drainage moves runoff away from the pavement. Blocked outlets can cause ponding. Maintenance matters after construction. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Give the rain somewhere to go. Drainage moves runoff away from the pavement. Blocked outlets can cause ponding. Maintenance matters after construction. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -934,7 +934,7 @@ Good teamwork starts with a conversation.
 • Record instructions and changes.
 • Raise questions before they delay work.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -944,7 +944,7 @@ Good teamwork starts with a conversation.
 
 Agree roles and reporting lines. Record instructions and changes. Raise questions before they delay work.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -956,7 +956,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Good teamwork starts with a conversation. Agree roles and reporting lines. Record instructions and changes. Raise questions before they delay work. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Good teamwork starts with a conversation. Agree roles and reporting lines. Record instructions and changes. Raise questions before they delay work. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -974,7 +974,7 @@ Ask about the work behind the name.
 • The contractor's actual role.
 • A contact who has agreed to be a reference.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -984,7 +984,7 @@ Ask about the work behind the name.
 
 The type and scope of the work. The contractor's actual role. A contact who has agreed to be a reference.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -996,7 +996,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Ask about the work behind the name. The type and scope of the work. The contractor's actual role. A contact who has agreed to be a reference. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Ask about the work behind the name. The type and scope of the work. The contractor's actual role. A contact who has agreed to be a reference. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -1014,7 +1014,7 @@ Every change tells a story.
 • Include the dates of each image.
 • Describe the work between the two stages.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1024,7 +1024,7 @@ Every change tells a story.
 
 Use the same viewpoint where possible. Include the dates of each image. Describe the work between the two stages.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1036,7 +1036,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Every change tells a story. Use the same viewpoint where possible. Include the dates of each image. Describe the work between the two stages. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Every change tells a story. Use the same viewpoint where possible. Include the dates of each image. Describe the work between the two stages. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -1054,7 +1054,7 @@ Make the next step clear.
 • Resolve constraints and required decisions.
 • Assign clear actions and owners.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1064,7 +1064,7 @@ Make the next step clear.
 
 Review progress against the programme. Resolve constraints and required decisions. Assign clear actions and owners.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1076,7 +1076,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Make the next step clear. Review progress against the programme. Resolve constraints and required decisions. Assign clear actions and owners. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Make the next step clear. Review progress against the programme. Resolve constraints and required decisions. Assign clear actions and owners. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -1094,7 +1094,7 @@ Your next tender starts with a brief.
 • Include the submission requirements.
 • State the closing date and contact person.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1104,7 +1104,7 @@ Your next tender starts with a brief.
 
 Attach the relevant drawings and scope. Include the submission requirements. State the closing date and contact person.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1116,7 +1116,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Your next tender starts with a brief. Attach the relevant drawings and scope. Include the submission requirements. State the closing date and contact person. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Your next tender starts with a brief. Attach the relevant drawings and scope. Include the submission requirements. State the closing date and contact person. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -1134,7 +1134,7 @@ Small steps. Bigger possibilities.
 • Water infrastructure needs coordination.
 • Drainage helps protect the work.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1144,7 +1144,7 @@ Small steps. Bigger possibilities.
 
 Road layers support the finished surface. Water infrastructure needs coordination. Drainage helps protect the work.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1156,7 +1156,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Small steps. Bigger possibilities. Road layers support the finished surface. Water infrastructure needs coordination. Drainage helps protect the work. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Small steps. Bigger possibilities. Road layers support the finished surface. Water infrastructure needs coordination. Drainage helps protect the work. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 
@@ -1174,7 +1174,7 @@ Let’s talk about what you want to build.
 • Water, sewer, structures and buildings.
 • Send your scope or drawings for discussion.
 
-Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://onpointcivils.co.zw/.
+Discuss your requirements on WhatsApp: https://wa.me/263782381986 or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1184,7 +1184,7 @@ Let’s talk about what you want to build.
 
 Roads and drainage. Water, sewer, structures and buildings. Send your scope or drawings for discussion.
 
-For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://onpointcivils.co.zw/.
+For scope and quotation enquiries, contact info@onpointcivils.co.zw or visit https://www.onpointcivils.co.zw/.
 
 #OnPointCivils #CivilEngineeringZimbabwe #ConstructionZW
 
@@ -1196,7 +1196,7 @@ WhatsApp +263782381986 to discuss your requirements.
 
 **Google Business Profile**
 
-Let’s talk about what you want to build. Roads and drainage. Water, sewer, structures and buildings. Send your scope or drawings for discussion. Visit https://onpointcivils.co.zw/ to discuss scope and quotation.
+Let’s talk about what you want to build. Roads and drainage. Water, sewer, structures and buildings. Send your scope or drawings for discussion. Visit https://www.onpointcivils.co.zw/ to discuss scope and quotation.
 
 **Alt text**
 

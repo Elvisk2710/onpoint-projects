@@ -26,6 +26,11 @@ DirectoryIndex index.php
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^projects/([a-z0-9-]+)/?$ pages/project.php?slug=$1 [L,QSA]
 
+  # --- Standalone pages added in admin → Pages (e.g. /privacy) ---
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^([a-z0-9-]+)/?$ page.php?slug=$1 [L,QSA]
+
   # --- Machine-readable files (search engines + AI assistants) ---
   RewriteRule ^sitemap\.xml$ sitemap.php [L]
   RewriteRule ^feed\.xml$ feed.php [L]

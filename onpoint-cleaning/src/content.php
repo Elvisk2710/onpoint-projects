@@ -227,3 +227,150 @@ function latest_post_update(): ?string
         return null;
     }
 }
+
+// ---------------------------------------------------------------------------
+// Editable website content (services, testimonials, FAQs...) and standalone pages
+// ---------------------------------------------------------------------------
+
+/** Slugs a standalone page may not use (real folders/files, or handled elsewhere). */
+const RESERVED_PAGE_SLUGS = ['admin', 'api', 'assets', 'blog', 'uploads', 'projects', 'includes', 'src', 'migrations', 'pages', 'sitemap', 'feed', 'robots', 'install', 'index', 'page', 'llms'];
+
+/** Content kinds this site manages. Defined per site in includes/profile.php → site_content_kinds(). */
+function content_kinds(): array
+{
+    return function_exists('site_content_kinds') ? site_content_kinds() : [];
+}
+
+/** SQL that creates the content tables (idempotent). Mirrors schema.sql. */
+function content_create_tables(PDO $pdo): void
+{
+    $pdo->exec("CREATE TABLE IF NOT EXISTS content_items (
+      id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, kind VARCHAR(32) NOT NULL, icon VARCHAR(40) NULL,
+      title VARCHAR(255) NOT NULL DEFAULT '', subtitle VARCHAR(255) NULL, meta VARCHAR(255) NULL, body TEXT NULL, tags TEXT NULL,
+      sort_order INT NOT NULL DEFAULT 0, is_active TINYINT(1) NOT NULL DEFAULT 1,
+      created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP, updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+      INDEX idx_content_kind (kind, is_active, sort_order)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+    $pdo->exec("CREATE TABLE IF NOT EXISTS pages (
+      id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, slug VARCHAR(190) NOT NULL UNIQUE, title VARCHAR(255) NOT NULL,
+      body_html MEDIUMTEXT NULL, meta_description VARCHAR(320) NULL, is_published TINYINT(1) NOT NULL DEFAULT 1,
+      show_in_footer TINYINT(1) NOT NULL DEFAULT 1, sort_order INT NOT NULL DEFAULT 0,
+      created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP, updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+}
+
+/**
+ * First-run setup: creates the tables if missing and loads this site's starting content once
+ * (flagged in site_settings so anything an admin later deletes stays deleted). Returns true when the DB is usable.
+ */
+function content_boot(): bool
+{
+    static $ok = null;
+    if ($ok !== null) {
+        return $ok;
+    }
+    $pdo = db(false);
+    if (!$pdo) {
+        return $ok = false;
+    }
+    try {
+        if (setting('content_seeded') === '1') {
+            return $ok = true;
+        }
+        content_create_tables($pdo);
+        $claim = $pdo->prepare("INSERT IGNORE INTO site_settings (setting_key, setting_value) VALUES ('content_seeded', '1')");
+        $claim->execute();
+        if ($claim->rowCount() === 1 && function_exists('site_content_seed')) {
+            try {
+                $seed = site_content_seed();
+                $ins = $pdo->prepare('INSERT INTO content_items (kind, icon, title, subtitle, meta, body, tags, sort_order) VALUES (?,?,?,?,?,?,?,?)');
+                foreach ($seed['items'] ?? [] as $kind => $rows) {
+                    $cols = content_kinds()[$kind]['cols'] ?? [];
+                    foreach ($rows as $i => $row) {
+                        $v = ['icon' => null, 'title' => '', 'subtitle' => null, 'meta' => null, 'body' => null, 'tags' => null];
+                        foreach ($cols as $n => $col) {
+                            $val = $row[$n] ?? null;
+                            $v[$col] = is_array($val) ? implode("\n", $val) : $val;
+                        }
+                        $ins->execute([$kind, $v['icon'], $v['title'], $v['subtitle'], $v['meta'], $v['body'], $v['tags'], ($i + 1) * 10]);
+                    }
+                }
+                $pg = $pdo->prepare('INSERT IGNORE INTO pages (slug, title, body_html, meta_description, show_in_footer, sort_order) VALUES (?,?,?,?,?,?)');
+                foreach ($seed['pages'] ?? [] as $i => $page) {
+                    $pg->execute([$page['slug'], $page['title'], sanitize_html($page['body']), $page['description'] ?? null, $page['footer'] ?? 1, ($i + 1) * 10]);
+                }
+            } catch (Throwable $e) {
+                $pdo->exec("DELETE FROM site_settings WHERE setting_key = 'content_seeded'");
+                throw $e;
+            }
+        }
+        settings(true);
+        return $ok = true;
+    } catch (Throwable $e) {
+        error_log('content_boot: ' . $e->getMessage());
+        return $ok = false;
+    }
+}
+
+/**
+ * Active items of one kind as plain tuples in the order of the kind's `cols`
+ * (tags become arrays). Falls back to the built-in starting content if the database is unreachable.
+ */
+function content_rows(string $kind): array
+{
+    $cols = content_kinds()[$kind]['cols'] ?? [];
+    $toTuple = static function (array $r) use ($cols): array {
+        $t = [];
+        foreach ($cols as $c) {
+            $v = $r[$c] ?? '';
+            $t[] = $c === 'tags' ? array_values(array_filter(array_map('trim', preg_split('/\R/', (string) $v) ?: []))) : (string) $v;
+        }
+        return $t;
+    };
+    if (content_boot()) {
+        try {
+            $stmt = db()->prepare('SELECT * FROM content_items WHERE kind = ? AND is_active = 1 ORDER BY sort_order, id');
+            $stmt->execute([$kind]);
+            return array_map($toTuple, $stmt->fetchAll());
+        } catch (Throwable $e) {
+            error_log('content_rows: ' . $e->getMessage());
+        }
+    }
+    $fallback = function_exists('site_content_seed') ? (site_content_seed()['items'][$kind] ?? []) : [];
+    return array_map(static fn (array $row): array => array_map(static fn ($v) => $v, array_pad($row, count($cols), '')), $fallback);
+}
+
+function content_page(string $slug, bool $publishedOnly = true): ?array
+{
+    if (!content_boot()) {
+        $seed = function_exists('site_content_seed') ? (site_content_seed()['pages'] ?? []) : [];
+        foreach ($seed as $p) {
+            if ($p['slug'] === $slug) {
+                return ['slug' => $p['slug'], 'title' => $p['title'], 'body_html' => $p['body'], 'meta_description' => $p['description'] ?? '', 'updated_at' => date('Y-m-d H:i:s')];
+            }
+        }
+        return null;
+    }
+    try {
+        $stmt = db()->prepare('SELECT * FROM pages WHERE slug = ?' . ($publishedOnly ? ' AND is_published = 1' : ''));
+        $stmt->execute([$slug]);
+        return $stmt->fetch() ?: null;
+    } catch (Throwable $e) {
+        return null;
+    }
+}
+
+/** Published standalone pages (for footers, sitemap, llms.txt). */
+function public_pages(bool $footerOnly = false): array
+{
+    if (!content_boot()) {
+        return [];
+    }
+    try {
+        $rows = db()->query('SELECT slug, title, meta_description, updated_at FROM pages WHERE is_published = 1' . ($footerOnly ? ' AND show_in_footer = 1' : '') . ' ORDER BY sort_order, id')->fetchAll();
+        $own = function_exists('site_reserved_page_slugs') ? site_reserved_page_slugs() : []; // pages this site serves from its own files
+        return array_values(array_filter($rows, static fn (array $r): bool => !in_array($r['slug'], $own, true)));
+    } catch (Throwable $e) {
+        return [];
+    }
+}

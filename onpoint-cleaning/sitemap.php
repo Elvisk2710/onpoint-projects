@@ -10,6 +10,9 @@ foreach ($p['static_pages'] as $path) {
     $isBlog = $path === rtrim(BLOG_PATH, '/') . '/';
     $rows[] = ['loc' => SITE_URL . $path, 'lastmod' => ($isHome || $isBlog) ? $latest : null, 'images' => []];
 }
+foreach (public_pages() as $pg) {
+    $rows[] = ['loc' => SITE_URL . '/' . $pg['slug'], 'lastmod' => $pg['updated_at'], 'images' => []];
+}
 foreach (public_posts(5000) as $post) {
     $rows[] = ['loc' => SITE_URL . post_path($post['slug']), 'lastmod' => $post['updated_at'],
         'images' => $post['cover_image'] ? [upload_url($post['cover_image'])] : []];

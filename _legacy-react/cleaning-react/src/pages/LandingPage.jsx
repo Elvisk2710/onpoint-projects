@@ -1557,7 +1557,7 @@ const OnpointLanding = () => {
                         />
                       ),
                       title: "Visit Us",
-                      details: ["26 Connaught Rd", "Avondale", "Harare"],
+                      details: ["1 Ambrose 86 Chosiah Chinamano Avenue", "Harare"],
                       bgColor: colors.primary,
                     },
                   ].map((contact, index) => (

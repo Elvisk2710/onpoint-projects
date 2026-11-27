@@ -136,10 +136,10 @@ function throttle_clear(string $bucket, string $key): void
 // ---------------------------------------------------------------------------
 // Site settings (key/value)
 // ---------------------------------------------------------------------------
-function settings(): array
+function settings(bool $refresh = false): array
 {
     static $cache = null;
-    if ($cache === null) {
+    if ($cache === null || $refresh) {
         $cache = [];
         $pdo = db(false);
         if ($pdo) {
@@ -210,4 +210,71 @@ function to_mysql_datetime(string $value): ?string
     }
     $ts = strtotime($value);
     return $ts ? date('Y-m-d H:i:s', $ts) : null;
+}
+
+// ---------------------------------------------------------------------------
+// Business profile + contact details (single source of truth)
+// ---------------------------------------------------------------------------
+/**
+ * Each site defines `site_profile_base()` (includes/profile.php) with its default facts.
+ * Anything saved in admin → Settings (address, phone, email, company name) overrides the default,
+ * so structured data, llms.txt, the footer and the contact sections always agree.
+ */
+function site_profile(): array
+{
+    static $p = null;
+    if ($p !== null) {
+        return $p;
+    }
+    $p = site_profile_base();
+    $p['call'] = $p['call'] ?? $p['phones'];
+    if (($addr = trim(setting('address'))) !== '') {
+        $p['address']['street'] = $addr;
+    }
+    if (($phone = trim(setting('phone'))) !== '') {
+        $norm = '+' . preg_replace('/\D+/', '', $phone);
+        $p['phones'] = array_values(array_unique([$norm, ...$p['phones']]));
+        $p['call'] = array_values(array_unique([$norm, ...$p['call']]));
+    }
+    if (($mail = trim(setting('email'))) !== '') {
+        $p['emails'] = array_values(array_unique([$mail, ...$p['emails']]));
+    }
+    return $p;
+}
+
+/** '+263782381986' → '+263 78 238 1986' */
+function fmt_phone(string $n): string
+{
+    $d = preg_replace('/\D+/', '', $n);
+    if (str_starts_with($d, '2634') && strlen($d) === 12) { // Harare landline
+        return '+263 ' . substr($d, 3, 3) . ' ' . substr($d, 6);
+    }
+    if (str_starts_with($d, '263') && strlen($d) === 12) {
+        return '+263 ' . substr($d, 3, 2) . ' ' . substr($d, 5, 3) . ' ' . substr($d, 8);
+    }
+    return $n;
+}
+
+function contact_address(): string
+{
+    $a = site_profile()['address'];
+    return $a['street'] . ', ' . $a['locality'];
+}
+
+/** Linked phone numbers, e.g. contact_links('call') or contact_links('whatsapp'). */
+function contact_links(string $kind, string $sep = ' · '): string
+{
+    $out = [];
+    foreach (site_profile()[$kind] ?? [] as $n) {
+        $d = preg_replace('/\D+/', '', $n);
+        $href = $kind === 'whatsapp' ? 'https://wa.me/' . $d : 'tel:+' . $d;
+        $ext = $kind === 'whatsapp' ? ' target="_blank" rel="noopener noreferrer"' : '';
+        $out[] = '<a href="' . e($href) . '"' . $ext . '>' . e(fmt_phone($n)) . '</a>';
+    }
+    return implode($sep, $out);
+}
+
+function contact_email_links(string $sep = '<br>'): string
+{
+    return implode($sep, array_map(static fn (string $m): string => '<a href="mailto:' . e($m) . '">' . e($m) . '</a>', site_profile()['emails']));
 }

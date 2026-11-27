@@ -54,12 +54,12 @@ function blog_meta(): array
 function nav_items(): array
 {
     return [
-        'about' => ['/#about', 'About'],
+        'about' => [content_page('about') ? '/about' : '/#about', 'About'],
         'services' => ['/#services', 'Services'],
         'pest' => ['/#pest-control', 'Pest Control'],
         'clients' => ['/#testimonials', 'Clients'],
         'blog' => [rtrim(BLOG_PATH, '/') . '/', blog_meta()['nav']],
-        'contact' => ['/#contact', 'Contact'],
+        'contact' => ['/contact', 'Contact'],
     ];
 }
 
@@ -143,11 +143,12 @@ function page_footer(): void
       <div>
         <h4>Quick Links</h4>
         <ul>
-          <li><a href="/#about">About Us</a></li>
+          <li><a href="<?= e(nav_items()['about'][0]) ?>">About Us</a></li>
           <li><a href="<?= e(rtrim(BLOG_PATH, '/')) ?>/">Blog</a></li>
           <li><a href="/#testimonials">Clients</a></li>
-          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/contact">Contact</a></li>
           <li><a href="/#contact">Get a Quote</a></li>
+          <?php foreach (public_pages(true) as $pg): if ($pg['slug'] === 'about') { continue; } ?><li><a href="/<?= e($pg['slug']) ?>"><?= e($pg['title']) ?></a></li><?php endforeach; ?>
         </ul>
       </div>
     </div>

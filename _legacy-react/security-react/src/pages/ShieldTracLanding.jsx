@@ -1563,7 +1563,7 @@ const ShieldTracLanding = () => {
                     {
                       icon: <EnvironmentOutlined />,
                       title: "Address",
-                      details: ["26 Connaught Avondale", "Harare, Zimbabwe"],
+                      details: ["1 Ambrose 86 Chosiah Chinamano Avenue", "Harare, Zimbabwe"],
                     },
                   ].map((contact, index) => (
                     <div

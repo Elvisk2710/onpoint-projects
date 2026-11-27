@@ -46,12 +46,12 @@ function blog_meta(): array
 function nav_items(): array
 {
     return [
-        'about' => ['/#about', 'About'],
+        'about' => [content_page('about') ? '/about' : '/#about', 'About'],
         'services' => ['/#services', 'Services'],
         'why' => ['/#why-us', 'Why Choose Us'],
         'clients' => ['/#testimonials', 'Clients'],
         'blog' => [rtrim(BLOG_PATH, '/') . '/', blog_meta()['nav']],
-        'contact' => ['/#contact', 'Contact'],
+        'contact' => ['/contact', 'Contact'],
     ];
 }
 
@@ -92,7 +92,7 @@ function page_header(string $active = ''): void
 {
     ?>
 <a class="skip" href="#main">Skip to content</a>
-<div class="topline"><div class="container"><span>24/7 support</span><a href="tel:+263788094724">+263 78 809 4724</a></div></div>
+<div class="topline"><div class="container"><span>24/7 support</span><a href="tel:<?= e(site_profile()['call'][0]) ?>"><?= e(fmt_phone(site_profile()['call'][0])) ?></a></div></div>
 <header class="site-header">
   <div class="container nav">
     <?= logo_block() ?>
@@ -113,7 +113,7 @@ function page_header(string $active = ''): void
 
 function page_footer(): void
 {
-    $services = ['Manned Security', 'Cash Management', 'Private Investigations', 'Alarm Systems', 'CCTV Security', 'Access Solutions'];
+    $services = array_column(content_rows('service'), 1);
     ?>
 </main>
 <footer class="site-footer">
@@ -130,12 +130,13 @@ function page_footer(): void
       <div>
         <h4>Quick Links</h4>
         <ul>
-          <li><a href="/#about">About Us</a></li>
+          <li><a href="<?= e(nav_items()['about'][0]) ?>">About Us</a></li>
           <li><a href="/#services">Services</a></li>
           <li><a href="/#why-us">Why Choose Us</a></li>
           <li><a href="/#testimonials">Testimonials</a></li>
           <li><a href="<?= e(rtrim(BLOG_PATH, '/')) ?>/">Blog</a></li>
-          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <?php foreach (public_pages(true) as $pg): if ($pg['slug'] === 'about') { continue; } ?><li><a href="/<?= e($pg['slug']) ?>"><?= e($pg['title']) ?></a></li><?php endforeach; ?>
         </ul>
       </div>
       <div>

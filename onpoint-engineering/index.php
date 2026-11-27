@@ -1,18 +1,12 @@
 <?php
 require __DIR__ . '/includes/layout.php';
-$faqs = [
-    ['What kind of projects do you take on?', 'Civil engineering and construction work, including roads, structures, water and sewer infrastructure, and buildings. If you\'re not sure whether your project fits, get in touch and we\'ll talk it through.'],
-    ['How do I get a quote?', 'Contact us by phone, WhatsApp or the form below with a short description of the work and where it is. We\'ll arrange to discuss the details and, where needed, visit the site before preparing a quote.'],
-    ['Do you handle both design and construction?', 'Yes. We can take a project from design through to completion, so you deal with one team throughout.'],
-    ['How do you manage safety on site?', 'Risks are identified and planned for before work starts, everyone on site wears protective equipment and follows clear site rules, and work is inspected as it progresses.'],
-    ['What is the best way to reach you?', 'Phone or WhatsApp is quickest. All our numbers are listed in the contact section below.'],
-];
+$faqs = content_rows('faq');
 
 page_head([
     'title' => 'OnPoint Civils | Civil Engineering and Construction',
     'description' => site_profile()['home_description'],
     'path' => '/',
-    'nodes' => array_merge(seo_home_nodes(), [['@type' => 'FAQPage', '@id' => SITE_URL . '/#faq', 'mainEntity' => array_map(static fn (array $f): array => ['@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f[1]]], $faqs)]]),
+    'nodes' => array_merge(seo_home_nodes(), !$faqs ? [] : [['@type' => 'FAQPage', '@id' => SITE_URL . '/#faq', 'mainEntity' => array_map(static fn (array $f): array => ['@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f[1]]], $faqs)]]),
 ]);
 page_header('home');
 ?>
@@ -96,26 +90,20 @@ page_header('home');
         <p class="lead">The main areas of work we take on.</p>
       </div>
       <div class="services">
-        <div class="service reveal">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 30L14 6M36 30L26 6M20 8v4M20 16v4M20 24v6"/></svg>
-          <h3>Roads</h3>
-          <p>Road construction and rehabilitation, earthworks, surfacing and drainage.</p>
+        <?php
+        $svgs = [
+            'roads' => '<path d="M4 30L14 6M36 30L26 6M20 8v4M20 16v4M20 24v6"/>',
+            'structures' => '<path d="M2 28h36M6 28V18M34 28V18M2 18q18-14 36 0M14 28V13M26 28V13"/>',
+            'water' => '<path d="M20 4c7 9 11 15 11 21a11 11 0 01-22 0c0-6 4-12 11-21z"/>',
+            'buildings' => '<path d="M4 36V12l12-6v30M16 36V16h20v20M2 36h36M21 21h4M29 21h4M21 28h4M29 28h4"/>',
+        ];
+        foreach (content_rows('service') as $i => [$icon, $title, $desc]): ?>
+        <div class="service reveal"<?= $i ? ' style="--d:.' . min($i, 5) . 's"' : '' ?>>
+          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8"><?= $svgs[$icon] ?? $svgs['buildings'] ?></svg>
+          <h3><?= e($title) ?></h3>
+          <p><?= e($desc) ?></p>
         </div>
-        <div class="service reveal" style="--d:.1s">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 28h36M6 28V18M34 28V18M2 18q18-14 36 0M14 28V13M26 28V13"/></svg>
-          <h3>Structures</h3>
-          <p>Bridges, culverts, retaining walls and reinforced concrete works.</p>
-        </div>
-        <div class="service reveal" style="--d:.2s">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 4c7 9 11 15 11 21a11 11 0 01-22 0c0-6 4-12 11-21z"/></svg>
-          <h3>Water and Sewer</h3>
-          <p>Water reticulation, sewer lines, stormwater and related civil works.</p>
-        </div>
-        <div class="service reveal" style="--d:.3s">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 36V12l12-6v30M16 36V16h20v20M2 36h36M21 21h4M29 21h4M21 28h4M29 28h4"/></svg>
-          <h3>Buildings</h3>
-          <p>Commercial, industrial and residential construction, including site works.</p>
-        </div>
+        <?php endforeach; ?>
       </div>
     </div>
   </section>
@@ -146,15 +134,15 @@ page_header('home');
         <h2>From first call to handover</h2>
       </div>
       <div class="steps">
-        <div class="step reveal"><h3>Site visit</h3><p>We meet you, look at the site and agree on what needs to be done.</p></div>
-        <div class="step reveal" style="--d:.1s"><h3>Design and pricing</h3><p>You receive the design, a programme and a quote.</p></div>
-        <div class="step reveal" style="--d:.2s"><h3>Construction</h3><p>The work is carried out and you are kept updated on progress.</p></div>
-        <div class="step reveal" style="--d:.3s"><h3>Handover</h3><p>Final inspection and handover of the completed work.</p></div>
+        <?php foreach (content_rows('step') as $i => [$title, $desc]): ?>
+        <div class="step reveal"<?= $i ? ' style="--d:.' . min($i, 5) . 's"' : '' ?>><h3><?= e($title) ?></h3><p><?= e($desc) ?></p></div>
+        <?php endforeach; ?>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
+  <?php if ($faqs): ?>
   <section class="section">
     <div class="container faq-wrap">
       <div class="reveal">
@@ -172,6 +160,7 @@ page_header('home');
       </div>
     </div>
   </section>
+  <?php endif; ?>
 
   <!-- Contact -->
   <section class="section alt" id="contact">
@@ -187,45 +176,40 @@ page_header('home');
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg>
             <div>
               <h4>Mobile</h4>
-              <a href="tel:+263782381986">+263 78 238 1986</a>
-              <a href="tel:+263788094724">+263 78 809 4724</a>
-              <a href="tel:+263712734834">+263 71 273 4834</a>
+              <?php foreach (site_profile()['call'] as $n): ?><a href="tel:<?= e($n) ?>"><?= e(fmt_phone($n)) ?></a><?php endforeach; ?>
             </div>
           </div>
           <div class="info-item reveal" style="--d:.1s">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>
             <div>
               <h4>Landline</h4>
-              <p><a href="tel:+263242328474" style="display:inline">242 328474</a> / <a href="tel:+263242328475" style="display:inline">5</a></p>
+              <p><a href="tel:<?= e(site_profile()['landline']) ?>" style="display:inline"><?= e(fmt_phone(site_profile()['landline'])) ?></a></p>
             </div>
           </div>
           <div class="info-item reveal" style="--d:.2s">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/></svg>
             <div>
               <h4>WhatsApp</h4>
-              <a href="https://wa.me/263782381986" target="_blank" rel="noopener">+263 78 238 1986</a>
-              <a href="https://wa.me/263788094724" target="_blank" rel="noopener">+263 78 809 4724</a>
+              <?php foreach (site_profile()['whatsapp'] as $n): ?><a href="https://wa.me/<?= e(preg_replace('/\D+/', '', $n)) ?>" target="_blank" rel="noopener"><?= e(fmt_phone($n)) ?></a><?php endforeach; ?>
             </div>
           </div>
           <div class="info-item reveal">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
             <div>
               <h4>Email</h4>
-              <a href="mailto:info@onpointcivils.co.zw">info@onpointcivils.co.zw</a>
-              <a href="mailto:richard@onpointcivils.co.zw">richard@onpointcivils.co.zw</a>
-              <a href="mailto:sales@onpointcivils.co.zw">sales@onpointcivils.co.zw</a>
+              <?php foreach (site_profile()['emails'] as $m): ?><a href="mailto:<?= e($m) ?>"><?= e($m) ?></a><?php endforeach; ?>
             </div>
           </div>
           <div class="info-item reveal">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
             <div>
               <h4>Address</h4>
-              <p>1 Ambrose, 86 Chinamano Avenue</p>
+              <p><?= e(contact_address()) ?></p>
             </div>
           </div>
         </div>
 
-        <form class="form reveal" id="contactForm" data-wa="263782381986" style="--d:.1s">
+        <form class="form reveal" id="contactForm" data-wa="<?= e(preg_replace('/\D+/', '', site_profile()['whatsapp'][0])) ?>" style="--d:.1s">
           <h3>Send us a message</h3>
           <p>This opens WhatsApp with your message ready to send.</p>
           <div class="field-row">

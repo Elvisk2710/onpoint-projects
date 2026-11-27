@@ -20,6 +20,11 @@ DirectoryIndex index.php
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^blog/([a-z0-9-]+)/?$ blog/post.php?slug=$1 [L,QSA]
 
+  # --- Standalone pages (About, Contact, Privacy, anything added in admin → Pages): /about, /contact ---
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^([a-z0-9-]+)/?$ page.php?slug=$1 [L,QSA]
+
   # --- Machine-readable files (search engines + AI assistants) ---
   RewriteRule ^sitemap\.xml$ sitemap.php [L]
   RewriteRule ^feed\.xml$ feed.php [L]

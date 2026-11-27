@@ -65,7 +65,7 @@ function page_header(string $active = ''): void
         <?php foreach (nav_items() as $key => [$href, $label]): ?>
           <li><a href="<?= e($href) ?>" <?= $key === $active ? 'class="active" aria-current="page"' : '' ?>><?= e($label) ?></a></li>
         <?php endforeach; ?>
-        <li><a href="tel:+263782381986" class="btn">Call +263 78 238 1986</a></li>
+        <li><a href="tel:<?= e(site_profile()['call'][0]) ?>" class="btn">Call <?= e(fmt_phone(site_profile()['call'][0])) ?></a></li>
       </ul>
     </div>
   </header>
@@ -83,16 +83,16 @@ function page_footer(): void
         <div class="footer-about">
           <a href="/" class="logo"><span class="logo-mark">O</span>OnPoint <span class="sub">Civils</span></a>
           <p>Civil engineering and construction.</p>
-          <p style="margin-top:10px">1 Ambrose, 86 Chinamano Avenue</p>
+          <p style="margin-top:10px"><?= e(contact_address()) ?></p>
         </div>
         <div><h5>Pages</h5><ul>
           <?php foreach (nav_items() as [$href, $label]): ?><li><a href="<?= e($href) ?>"><?= e($label) ?></a></li><?php endforeach; ?>
         </ul></div>
-        <div><h5>Phone</h5><ul><li><a href="tel:+263782381986">+263 78 238 1986</a></li><li><a href="tel:+263788094724">+263 78 809 4724</a></li><li><a href="tel:+263712734834">+263 71 273 4834</a></li><li><a href="tel:+263242328474">242 328474/5</a></li></ul></div>
-        <div><h5>WhatsApp</h5><ul><li><a href="https://wa.me/263782381986" target="_blank" rel="noopener">+263 78 238 1986</a></li><li><a href="https://wa.me/263788094724" target="_blank" rel="noopener">+263 78 809 4724</a></li></ul></div>
-        <div><h5>Email</h5><ul><li><a href="mailto:info@onpointcivils.co.zw">info@onpointcivils.co.zw</a></li><li><a href="mailto:richard@onpointcivils.co.zw">richard@onpointcivils.co.zw</a></li><li><a href="mailto:sales@onpointcivils.co.zw">sales@onpointcivils.co.zw</a></li></ul></div>
+        <div><h5>Phone</h5><ul><?php foreach (site_profile()['call'] as $n): ?><li><a href="tel:<?= e($n) ?>"><?= e(fmt_phone($n)) ?></a></li><?php endforeach; ?><li><a href="tel:<?= e(site_profile()['landline']) ?>"><?= e(fmt_phone(site_profile()['landline'])) ?></a></li></ul></div>
+        <div><h5>WhatsApp</h5><ul><?php foreach (site_profile()['whatsapp'] as $n): ?><li><a href="https://wa.me/<?= e(preg_replace('/\D+/', '', $n)) ?>" target="_blank" rel="noopener"><?= e(fmt_phone($n)) ?></a></li><?php endforeach; ?></ul></div>
+        <div><h5>Email</h5><ul><?php foreach (site_profile()['emails'] as $m): ?><li><a href="mailto:<?= e($m) ?>"><?= e($m) ?></a></li><?php endforeach; ?></ul></div>
       </div>
-      <div class="footer-bottom">© <span data-year><?= date('Y') ?></span> OnPoint Civils</div>
+      <div class="footer-bottom">© <span data-year><?= date('Y') ?></span> OnPoint Civils<?php foreach (public_pages(true) as $pg): ?> · <a href="/<?= e($pg['slug']) ?>"><?= e($pg['title']) ?></a><?php endforeach; ?></div>
     </div>
   </footer>
   <script src="/assets/js/main.js?v=2"></script>

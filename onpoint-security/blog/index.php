@@ -80,7 +80,7 @@ page_header('blog');
     <p>Contact us today for a free security assessment and customized quote</p>
     <div class="actions">
       <a class="btn btn-light" href="/#contact">📞 Get Free Quote</a>
-      <a class="btn btn-ghost-light" href="tel:+263788094724">Call +263 78 809 4724</a>
+      <a class="btn btn-ghost-light" href="tel:<?= e(site_profile()['call'][0]) ?>">Call <?= e(fmt_phone(site_profile()['call'][0])) ?></a>
     </div>
   </div>
 </section>

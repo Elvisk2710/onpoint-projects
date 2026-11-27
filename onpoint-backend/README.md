@@ -37,6 +37,7 @@ Blog names/intro copy live in `blog_meta()` in each site's `includes/layout.php`
 |---|---|
 | `/blog/`, `/blog/{slug}` | public blog (server-rendered PHP) |
 | `/projects/`, `/projects/{slug}` | engineering only (`FEATURE_PROJECTS=true`) |
+| `/about`, `/privacy`, `/contact`, any page added in admin → Pages | standalone pages (cleaning, security; engineering has `/pages/about.php`, `/pages/contact.php` + `/privacy`) |
 | `/sitemap.xml` | generated from the database |
 | `/api/posts`, `/api/posts/{slug}`, `/api/site`, `/api/contact` (+ `/api/projects` on engineering) | JSON API |
 | `/admin/` | admin panel |
@@ -63,3 +64,9 @@ The old React versions of cleaning and security are kept in `../_legacy-react/` 
 4. Add the site in **Google Search Console** and **Bing Webmaster Tools**, and submit `https://yourdomain/sitemap.xml`.
 5. Claim/complete the **Google Business Profile** and keep name, address and phone identical to the site.
 6. Write articles that answer real customer questions; fill in Key takeaways and 2+ FAQs on each.
+
+## Editable website content (admin → Website content / Pages)
+Services, testimonials, FAQs, key figures and similar blocks live in the `content_items` table; About, Privacy and any other standalone page live in `pages`.
+Each site declares what it manages in `includes/profile.php` (`site_content_kinds()`) and its starting content in `site_content_seed()`.
+The tables are created and the starting content is loaded automatically the first time the site is opened (migration `002_content.sql` is optional), and after that the admin panel owns the content — deleting an item stays deleted.
+Phones, emails and address come from `site_profile()` (defaults in `profile.php`, overridden by admin → Settings) so every page, the footer, structured data and `llms.txt` agree.

@@ -22,8 +22,11 @@ page_header('about');
       <div class="reveal">
         <span class="label">Who we are</span>
         <h2>A practical approach to engineering</h2>
+        <?php $aboutPage = content_page('about'); ?>
+        <?php if ($aboutPage): ?><div class="prose" style="margin-top:20px;color:var(--muted)"><?= $aboutPage['body_html'] /* sanitised on save */ ?></div>
+        <?php else: ?>
         <p style="margin-top:20px;color:var(--muted)">We work closely with our clients so that decisions are made quickly and everyone knows where the project stands.</p>
-        <p style="margin-top:16px;color:var(--muted)">Our work covers roads, structures, water and sewer infrastructure, and buildings. Whatever the size of the job, we aim to plan it properly, price it fairly and build it well.</p>
+        <?php endif; ?>
       </div>
       <div class="reveal" style="--d:.1s">
         <div class="values">

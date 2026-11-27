@@ -91,7 +91,7 @@ page_header('blog');
         <div class="card-icon" aria-hidden="true">🐜</div>
         <h3>Pest emergency?</h3>
         <p>Available 24/7</p>
-        <p class="emergency-num"><a href="tel:+263782381986">0782381986</a><br><a href="tel:+263712734834">0712734834</a></p>
+        <p class="emergency-num"><?php foreach (site_profile()['call'] as $n): ?><a href="tel:<?= e($n) ?>"><?= e(fmt_phone($n)) ?></a><br><?php endforeach; ?></p>
       </div>
       <?php if ($related): ?>
         <div class="aside-card">

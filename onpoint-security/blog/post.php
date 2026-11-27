@@ -70,7 +70,7 @@ page_header('blog');
       </div>
       <div class="action-links">
         <a class="btn btn-primary" href="/#contact">Get a Free Quote</a>
-        <a class="btn btn-outline" href="tel:+263788094724">📞 +263 78 809 4724</a>
+        <a class="btn btn-outline" href="tel:<?= e(site_profile()['call'][0]) ?>">📞 <?= e(fmt_phone(site_profile()['call'][0])) ?></a>
       </div>
     </aside>
 
