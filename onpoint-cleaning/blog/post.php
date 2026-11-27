@@ -67,7 +67,7 @@ page_header('blog');
         <div class="card-icon" aria-hidden="true">🧹</div>
         <div>
           <h3>Want this done professionally?</h3>
-          <p>Our trained, certified team handles cleaning, hygiene and pest control. Get a free consultation and quote.</p>
+          <p>Our team handles cleaning, hygiene, fumigation and pest control. Get a free consultation and quote.</p>
           <a class="btn btn-primary btn-sm" href="/#contact">Book Appointment →</a>
         </div>
       </div>

@@ -21,27 +21,28 @@ page_header();
 <section class="hero">
   <div class="container hero-inner">
     <div class="hero-copy reveal">
-      <span class="pill"><?= icon('sparkle') ?> Internationally recognised · Harare</span>
+      <span class="pill"><?= icon('sparkle') ?> Cleaning · Fumigation · Pest control · Harare</span>
       <h1>Spotless spaces.<br><em>Pest-free</em> peace of mind.</h1>
-      <p class="lead">Onpoint Hygiene &amp; Fumigation keeps offices, restaurants, factories and homes across Africa clean, hygienic and pest-free, with certified teams and eco-friendly methods.</p>
+      <p class="lead">OnPoint Hygiene &amp; Fumigation provides cleaning, fumigation and pest-control services for offices, restaurants, factories and homes in Harare and across Zimbabwe.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#contact">Book an appointment <?= icon('arrow') ?></a>
         <a class="btn btn-outline" href="#services">See our services</a>
       </div>
       <ul class="trust">
-        <li><?= icon('check') ?> Licensed &amp; insured</li>
-        <li><?= icon('leaf') ?> Eco-friendly products</li>
+        <li><?= icon('check') ?> Cleaning &amp; hygiene services</li>
+        <li><?= icon('flask') ?> Fumigation &amp; pest control</li>
         <li><?= icon('phone') ?> 24/7 emergency line</li>
       </ul>
     </div>
     <div class="collage reveal" aria-hidden="true">
       <img class="c-main" src="/assets/images/cleaning_lady.png" alt="" width="460" height="520" fetchpriority="high">
       <img class="c-side" src="/assets/images/fumigation.png" alt="" width="240" height="240" loading="lazy">
-      <div class="c-chip"><strong>100%</strong><span>satisfaction<br>guarantee</span></div>
+      <div class="c-chip"><strong>Fumigation</strong><span>&amp; pest control<br>services</span></div>
     </div>
   </div>
 </section>
 
+<?php if ($stats): ?>
 <section class="stats" aria-label="Key figures">
   <div class="container">
     <dl class="stats-grid">
@@ -49,11 +50,12 @@ page_header();
     </dl>
   </div>
 </section>
+<?php endif; ?>
 
 <section class="section about" id="about">
   <div class="container about-inner reveal">
-    <span class="eyebrow">About us · Consistency in excellence</span>
-    <p class="about-statement">We're an internationally recognised cleaning and fumigation company delivering <em>authentic services, products and solutions</em> across Africa, so the places you work, eat and live stay healthy.</p>
+    <span class="eyebrow">About us</span>
+    <p class="about-statement">We provide <em>cleaning, fumigation and pest-control services</em> for homes, offices, restaurants and industrial sites in Zimbabwe, so the places you work, eat and live stay clean and hygienic.</p>
   </div>
 </section>
 
@@ -61,7 +63,7 @@ page_header();
   <div class="container">
     <div class="section-head split">
       <div><span class="eyebrow">Cleaning services</span><h2>From daily upkeep to the deep, difficult jobs.</h2></div>
-      <p class="muted">Ten specialised cleaning services.</p>
+      <p class="muted">Cleaning services for homes, offices and industry.</p>
     </div>
     <div class="svc-grid">
       <?php foreach ($cleaningServices as $i => [$icon, $title, $desc, $features]): ?>
@@ -84,7 +86,7 @@ page_header();
     <div class="reveal">
       <span class="eyebrow">Hygienic solutions</span>
       <h2>Restrooms and workplaces your people feel good about.</h2>
-      <p class="muted">Restroom sanitation, dispenser installation and servicing, and a steady supply of consumables, managed for you so your workforce stays healthy.</p>
+      <p class="muted">Restroom sanitation, dispenser installation and servicing, and a supply of hygiene consumables.</p>
       <ul class="hy-list">
         <?php foreach ($hygienicServices as [$icon, $title, $desc]): ?>
           <li><span class="hy-ico"><?= icon($icon) ?></span><div><h3><?= e($title) ?></h3><p class="muted"><?= e($desc) ?></p></div></li>
@@ -97,8 +99,8 @@ page_header();
 <section class="section pest" id="pest-control">
   <div class="container">
     <div class="section-head split">
-      <div><span class="eyebrow">Pest control &amp; fumigation</span><h2>Safe for your family, pets and planet. Not for pests.</h2></div>
-      <p>Fully licensed, insured and environmentally responsible: we protect the air you breathe and the water you drink.</p>
+      <div><span class="eyebrow">Pest control &amp; fumigation</span><h2>Fumigation and pest control for homes, offices and industry.</h2></div>
+      <p>Fumigation and treatment for cockroaches, flying insects, ants, bees and wasps, termites and rodents. Call us for a quote.</p>
     </div>
     <div class="pest-grid">
       <?php foreach ($pestControl as [$title, $desc]): ?>
@@ -123,6 +125,7 @@ page_header();
   </div>
 </section>
 
+<?php if ($testimonials): ?>
 <section class="section" id="testimonials">
   <div class="container">
     <div class="section-head">
@@ -142,6 +145,7 @@ page_header();
     </div>
   </div>
 </section>
+<?php endif; ?>
 
 <?php if ($latest): ?>
 <section class="section bg-soft" id="blog">

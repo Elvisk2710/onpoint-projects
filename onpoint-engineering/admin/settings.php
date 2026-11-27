@@ -14,6 +14,26 @@ $fields = [
     'same_as' => 'Social &amp; directory profile links',
 ];
 
+// First visit: fill empty company details with the site's current details so nothing starts blank.
+// (Done once, so an admin can still clear a field on purpose, e.g. notify_email.)
+if (setting('settings_prefilled') !== '1' && function_exists('site_profile_base')) {
+    $base = site_profile_base();
+    $defaults = [
+        'company_name' => $base['name'],
+        'email' => $base['emails'][0] ?? '',
+        'phone' => fmt_phone($base['call'][0] ?? $base['phones'][0] ?? ''),
+        'address' => $base['address']['street'] . ', ' . $base['address']['locality'],
+        'notify_email' => $base['emails'][0] ?? '',
+    ];
+    foreach ($defaults as $key => $value) {
+        if (trim(setting($key)) === '' && $value !== '') {
+            save_setting($key, $value);
+        }
+    }
+    save_setting('settings_prefilled', '1');
+    settings(true);
+}
+
 if (is_post()) {
     csrf_verify();
     $action = $_POST['action'] ?? '';

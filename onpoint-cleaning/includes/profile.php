@@ -8,7 +8,7 @@ function site_profile_base(): array
         'name' => 'OnPoint Hygiene And Fumigation Zimbabwe',
         'short_name' => 'OnPoint Hygiene & Fumigation',
         'home_title' => 'OnPoint Hygiene And Fumigation Zimbabwe | Professional Cleaning & Fumigation Services',
-        'home_description' => 'Professional cleaning, fumigation and pest control for homes, offices and industry across Zimbabwe. Certified team, 24/7 emergency service. Free quotes.',
+        'home_description' => 'Professional cleaning, fumigation and pest control for homes, offices and industry across Zimbabwe. 24/7 emergency line. Free quotes.',
         'org_type' => 'ProfessionalService',
         'description' => 'OnPoint Hygiene And Fumigation Zimbabwe provides professional cleaning, fumigation, pest control, office cleaning, deep cleaning, and industrial hygiene solutions. Trusted cleaning experts in Zimbabwe.',
         'logo' => '/assets/favicon.svg',
@@ -32,7 +32,8 @@ function site_profile_base(): array
             ['Basement & Parking Cleaning', 'Specialised cleaning for basements and parking facilities'],
             ['Flood Extraction & Drying', 'Emergency flood water extraction and drying services'],
             ['Restroom & Workplace Hygiene', 'Restroom sanitation, hygiene dispensers and consumables'],
-            ['Pest Control', 'Eco-friendly control of cockroaches, flying insects, ants, bees and wasps, termites and rodents'],
+            ['Fumigation', 'Fumigation services for homes, offices and industrial sites'],
+            ['Pest Control', 'Control of cockroaches, flying insects, ants, bees and wasps, termites and rodents'],
         ],
         'blog_name' => 'Hygiene Tips',
         'blog_description' => 'Practical cleaning, hygiene and pest-control advice from the Onpoint team.',
@@ -75,7 +76,7 @@ function site_content_seed(): array
                 [
                     'factory',
                     'Industrial Deep Cleaning',
-                    'Comprehensive industrial cleaning for factories and manufacturing plants',
+                    'Industrial cleaning for factories and manufacturing plants',
                     ['Factory cleaning', 'Manufacturing plants', 'Heavy-duty cleaning'],
                 ],
                 [
@@ -88,7 +89,7 @@ function site_content_seed(): array
                     'window',
                     'Window Cleaning',
                     'Professional window cleaning including high-rise rope access',
-                    ['High-rise windows', 'Rope access', 'Crystal clear results'],
+                    ['High-rise windows', 'Rope access', 'Interior and exterior'],
                 ],
                 [
                     'home',
@@ -106,13 +107,13 @@ function site_content_seed(): array
                     'flask',
                     'Cleaning Chemicals & Fumigation',
                     'Professional cleaning chemicals and integrated fumigation services',
-                    ['Eco-friendly chemicals', 'Integrated solutions', 'Quality products'],
+                    ['Cleaning chemicals', 'Fumigation', 'Integrated services'],
                 ],
                 [
                     'bin',
                     'Sanitary Disposal',
                     'Safe and hygienic waste disposal services',
-                    ['Waste management', 'Hygienic disposal', 'Compliance certified'],
+                    ['Waste management', 'Hygienic disposal'],
                 ],
                 [
                     'car',
@@ -128,46 +129,37 @@ function site_content_seed(): array
                 ],
             ],
             'hygiene' => [
-                ['restroom', 'Restroom Sanitation', 'Complete restroom hygiene solutions and dispensers'],
+                ['restroom', 'Restroom Sanitation', 'Restroom hygiene solutions and dispensers'],
                 ['pump', 'Sanitation Consumables', 'Supply of hygiene products and consumables'],
                 ['gear', 'Dispenser Services', 'Installation and maintenance of hygiene dispensers'],
-                ['building', 'Workplace Hygiene', 'Complete workplace hygiene management'],
+                ['building', 'Workplace Hygiene', 'Workplace hygiene management'],
             ],
             'pest' => [
-                ['Cockroach Control', 'Complete elimination of cockroach infestations'],
-                ['Flying Insect Control', 'Control of flies, mosquitoes, and other flying insects'],
-                ['Ant & Slug Elimination', 'Targeted solutions for ants and slugs'],
-                ['Bee & Wasp Removal', 'Safe removal of bees, wasps, and wood bees'],
-                ['Termite Control', 'Comprehensive termite prevention and elimination'],
-                ['Rodent Control', 'Complete rodent management solutions'],
+                ['Fumigation', 'Fumigation services for homes, offices and industrial sites'],
+                ['Cockroach Control', 'Treatment for cockroach infestations'],
+                ['Flying Insect Control', 'Control of flies, mosquitoes and other flying insects'],
+                ['Ant & Slug Control', 'Treatment for ants and slugs'],
+                ['Bee & Wasp Removal', 'Removal of bees, wasps and wood bees'],
+                ['Termite Control', 'Termite prevention and treatment'],
+                ['Rodent Control', 'Rodent control solutions'],
             ],
             'why' => [
-                ['team', 'Highly Professional Staff', 'Our team consists of trained and experienced professionals'],
-                ['shield', '100% Satisfaction Guarantee', 'We stand behind our work with a complete satisfaction guarantee'],
-                ['badge', 'Quality Control System', 'Rigorous quality checks ensure consistent excellent service'],
-                ['leaf', 'Eco-Friendly Solutions', 'Environmentally responsible pest control and cleaning methods'],
-                ['check', 'Compliance Certified', 'Fully licensed and insured with all necessary certifications'],
-                ['phone', '24/7 Emergency Service', 'Round-the-clock availability for urgent cleaning and pest control needs'],
+                ['building', 'Homes, offices & industry', 'We serve homes, offices, restaurants and industrial sites'],
+                ['sparkle', 'Cleaning & hygiene', 'Contract cleaning, deep cleaning and restroom hygiene from one company'],
+                ['flask', 'Fumigation & pest control', 'Fumigation and pest-control services for a range of common pests'],
+                ['phone', '24/7 emergency line', 'Call us for urgent cleaning and pest-control needs'],
+                ['check', 'Free quotes', 'Contact us for a free consultation and quote'],
             ],
-            'testimonial' => [
-                ['Mr. Innocent Murisa', 'Sterkinekor Movies', 'Operations Manager', 'Professional service with exceptional attention to detail across all our branches. Highly recommended!'],
-                ['Mr. Pride', 'Simbisa Branch (Chicken Inn)', 'Operations Manager', 'Reliable and thorough cleaning services that maintain our high standards of hygiene.'],
-                ['Mr. Adrian', 'All the Way Restaurant', 'Operations Manager', 'Their fumigation services have completely eliminated our pest problems. Excellent work!'],
-                ['Mrs. Kim', 'Café Nush', 'Operations Manager', 'The hygienic services have transformed our restroom facilities. Our customers have noticed the difference.'],
-            ],
-            'stat' => [
-                ['50+', 'Professional Staff'],
-                ['1000+', 'Satisfied Clients'],
-                ['24/7', 'Emergency Service'],
-                ['100%', 'Satisfaction Guarantee'],
-            ],
+            'testimonial' => [],
+            'stat' => [],
         ],
         'pages' => [
             ['slug' => 'about', 'title' => 'About us', 'footer' => 1, 'description' => 'About OnPoint Hygiene And Fumigation Zimbabwe: professional cleaning, fumigation and pest control for homes, offices and industry across Zimbabwe.',
-             'body' => '<p>We\'re an internationally recognised cleaning and fumigation company delivering <strong>authentic services, products and solutions</strong> across Africa, so the places you work, eat and live stay healthy.</p>
-<p>OnPoint Hygiene And Fumigation Zimbabwe provides daily contract cleaning, industrial deep cleaning, carpet and upholstery cleaning, window cleaning (including high-rise rope access), restroom and workplace hygiene, and eco-friendly pest control and fumigation for homes, offices, restaurants and industrial sites.</p>
-<h2>What we stand for</h2>
-<ul><li>Trained and experienced professional staff</li><li>A quality control system that keeps results consistent</li><li>Eco-friendly cleaning and pest-control methods</li><li>24/7 emergency service for urgent cleaning and pest problems</li></ul>
+             'body' => '<p>OnPoint Hygiene And Fumigation Zimbabwe provides cleaning, fumigation and pest-control services for homes, offices, restaurants and industrial sites in Zimbabwe.</p>
+<h2>Cleaning and hygiene</h2>
+<p>Daily contract cleaning, industrial deep cleaning, carpet and upholstery cleaning, window cleaning (including high-rise rope access), pre and post occupancy cleaning, floor surface treatment, basement and parking cleaning, flood extraction and drying, sanitary disposal, and restroom and workplace hygiene.</p>
+<h2>Fumigation and pest control</h2>
+<p>Fumigation services, and control of cockroaches, flying insects, ants, bees and wasps, termites and rodents.</p>
 <p>Call us or send a message for a free consultation and quote.</p>'],
             ['slug' => 'privacy', 'title' => 'Privacy policy', 'footer' => 1, 'description' => 'How OnPoint Hygiene And Fumigation Zimbabwe collects and uses personal information submitted through this website.',
              'body' => '<p>This page explains what personal information OnPoint Hygiene And Fumigation Zimbabwe collects through this website, why, and what we do with it.</p>

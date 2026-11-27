@@ -229,7 +229,8 @@ function site_profile(): array
     $p = site_profile_base();
     $p['call'] = $p['call'] ?? $p['phones'];
     if (($addr = trim(setting('address'))) !== '') {
-        $p['address']['street'] = $addr;
+        // Admins may type the town too; keep it out of the street line so it isn't repeated.
+        $p['address']['street'] = trim(preg_replace('/[,\s]*' . preg_quote($p['address']['locality'], '/') . '(,?\s*Zimbabwe)?\s*$/i', '', $addr), ', ') ?: $addr;
     }
     if (($phone = trim(setting('phone'))) !== '') {
         $norm = '+' . preg_replace('/\D+/', '', $phone);

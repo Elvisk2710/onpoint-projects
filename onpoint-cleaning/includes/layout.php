@@ -56,8 +56,7 @@ function nav_items(): array
     return [
         'about' => [content_page('about') ? '/about' : '/#about', 'About'],
         'services' => ['/#services', 'Services'],
-        'pest' => ['/#pest-control', 'Pest Control'],
-        'clients' => ['/#testimonials', 'Clients'],
+        'pest' => ['/#pest-control', 'Fumigation & Pest Control'],
         'blog' => [rtrim(BLOG_PATH, '/') . '/', blog_meta()['nav']],
         'contact' => ['/contact', 'Contact'],
     ];
@@ -127,7 +126,7 @@ function page_footer(): void
     <div class="footer-grid">
       <div>
         <?= logo_block() ?>
-        <p class="muted">Internationally recognized cleaning and fumigation company providing authentic services, products, and solutions across Africa.</p>
+        <p class="muted">Cleaning, hygiene, fumigation and pest-control services in Zimbabwe.</p>
       </div>
       <div>
         <h4>Our Services</h4>
@@ -145,7 +144,6 @@ function page_footer(): void
         <ul>
           <li><a href="<?= e(nav_items()['about'][0]) ?>">About Us</a></li>
           <li><a href="<?= e(rtrim(BLOG_PATH, '/')) ?>/">Blog</a></li>
-          <li><a href="/#testimonials">Clients</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/#contact">Get a Quote</a></li>
           <?php foreach (public_pages(true) as $pg): if ($pg['slug'] === 'about') { continue; } ?><li><a href="/<?= e($pg['slug']) ?>"><?= e($pg['title']) ?></a></li><?php endforeach; ?>
